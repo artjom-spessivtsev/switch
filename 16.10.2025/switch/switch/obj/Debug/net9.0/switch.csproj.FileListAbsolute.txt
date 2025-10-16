@@ -1,0 +1,14 @@
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\bin\Debug\net9.0\switch.exe
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\bin\Debug\net9.0\switch.deps.json
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\bin\Debug\net9.0\switch.runtimeconfig.json
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\bin\Debug\net9.0\switch.dll
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\bin\Debug\net9.0\switch.pdb
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\switch.AssemblyInfoInputs.cache
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\switch.AssemblyInfo.cs
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\switch.csproj.CoreCompileInputs.cache
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\switch.dll
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\refint\switch.dll
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\switch.pdb
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\switch.genruntimeconfig.cache
+C:\Users\opilane\source\repos\16.10.2025\switch\switch\obj\Debug\net9.0\ref\switch.dll
